@@ -94,7 +94,7 @@ body {
   background-image: url("../assets/images/bg-image-sm.png");
   background-size: cover;
   background-position: top center;
-  padding: 24px;
+  padding: 1.5rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -124,7 +124,7 @@ body {
   text-align: center;
 }
 .user__content + hr {
-  margin-block: 24px;
+  margin-block: 1.5rem;
 }
 
 .user__avatar {
@@ -153,7 +153,7 @@ body {
 .user__city {
   font-weight: 400;
   font-size: 0.875rem;
-  margin-block-start: 8px;
+  margin-block-start: 0.5rem;
 }
 
 .user__age,
@@ -165,14 +165,14 @@ body {
   display: flex;
   justify-content: space-between;
   padding-inline: 2rem;
-  padding-block-end: 24px;
+  padding-block-end: 1.5rem;
 }
 
 .user__stat {
   display: flex;
   align-items: center;
   flex-direction: column-reverse;
-  row-gap: 8px;
+  row-gap: 0.5rem;
 }
 .user__stat dt {
   font-size: 0.625rem;
