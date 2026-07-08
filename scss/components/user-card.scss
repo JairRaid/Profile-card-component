@@ -1,0 +1,79 @@
+@use "../abstracts" as *;
+
+.user {
+  display: inline-flex;
+  flex-direction: column;
+  border-radius: $radius;
+  overflow: hidden;
+  background-color: $white;
+  box-shadow: $card-shadow;
+}
+
+.user__content {
+  position: relative;
+  text-align: center;
+
+  & + hr {
+    margin-block: $spacing-300;
+  }
+}
+
+.user__avatar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: $radius-pill;
+  outline: 5px solid $white;
+}
+
+.user__name {
+  margin-block-start: 4rem;
+  font-weight: $fw-bold;
+  font-size: $fs-300;
+  line-height: 1.25;
+  color: $navy-950;
+}
+
+.user__age {
+  font-weight: $fw-regular;
+  font-size: $fs-300;
+  line-height: 1.25;
+}
+
+.user__city {
+  font-weight: $fw-regular;
+  font-size: $fs-200;
+  margin-block-start: $spacing-100;
+}
+
+.user__age,
+.user__city {
+  color: $gray-500;
+}
+
+.user__stats {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 2rem;
+  padding-block-end: $spacing-300;
+}
+
+.user__stat {
+  display: flex;
+  align-items: center;
+  flex-direction: column-reverse;
+  row-gap: $spacing-100;
+
+  & dt {
+    font-size: $fs-100;
+    letter-spacing: $ls-15;
+    color: $gray-500;
+  }
+
+  & dd {
+    font-weight: $fw-bold;
+    font-size: $fs-300;
+    color: $navy-950;
+  }
+}

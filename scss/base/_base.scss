@@ -1,0 +1,30 @@
+@use "../abstracts/variables" as *;
+
+body {
+  font-family: $ff-base;
+}
+
+.page-shell {
+  min-block-size: 100vh;
+  inline-size: 100%;
+  background-color: $blue-600;
+  background-image: url("../assets/images/bg-image-sm.png");
+  background-size: cover;
+  background-position: top center;
+  padding: $spacing-300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 48rem) {
+  .page-shell {
+    background-image: url("../assets/images/bg-image-md.png");
+  }
+}
+
+@media (min-width: 64rem) {
+  .page-shell {
+    background-image: url("../assets/images/bg-image-lg.png");
+  }
+}

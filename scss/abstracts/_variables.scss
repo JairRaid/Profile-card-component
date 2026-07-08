@@ -1,0 +1,48 @@
+// Colors
+$white: hsl(0 100% 100%);
+$gray-500: hsl(227 10% 46%);
+$gray-100: hsl(225 10% 92%);
+$blue-600: hsl(185 75% 39%);
+$blue-400: hsl(183 62% 54%);
+$navy-950: hsl(229 23% 23%);
+
+// Font families
+$ff-base:
+  "Kumbh Sans",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  BlinkMacSystemFont,
+  sans-serif;
+
+// Font weights
+$fw-bold: 700;
+$fw-regular: 400;
+
+// Font sizes
+$fs-100: 0.625rem;
+$fs-200: 0.875rem;
+$fs-300: 1.125rem;
+
+// Line height
+$lh-125: 1.25;
+
+// Letter spacings
+$ls-15: 0.0938rem;
+
+// Spacing
+$spacing-100: 8px;
+$spacing-200: 16px;
+$spacing-300: 24px;
+$spacing-700: 56px;
+
+// Border radius
+$radius: 15px;
+$radius-pill: 624.9375rem;
+$card-shadow: 0 50px 100px hsl(197 85% 20% / 0.25);
+
+// Breakpoints
+$bp-md: 768px;
+$bp-lg: 1024px;
+
+$transition: 180ms ease;
