@@ -27,8 +27,8 @@ Your users should be able to:
 
 ### Links
 
-- Solution URL:
-- Live Site URL:
+- Solution URL: https://github.com/JairRaid/Profile-card-component
+- Live Site URL: https://jairraid.github.io/Profile-card-component/
 
 ## My process
 
